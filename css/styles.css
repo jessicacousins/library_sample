@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: Georgia, serif;
+  color: #f2f2f2;
+}
+
+body {
+  background: radial-gradient(circle at top, #1c2230, #0b0e14);
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(120,90,255,0.15), transparent 40%),
+    radial-gradient(circle at 80% 60%, rgba(90,200,255,0.12), transparent 45%);
+  pointer-events: none;
+}
+
+.site-header {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+.site-header h1 {
+  font-size: 3rem;
+  letter-spacing: 0.05em;
+}
+
+.site-header p {
+  margin-top: 8px;
+  color: #c9d1ff;
+  font-style: italic;
+}
+
+.content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.book {
+  background: linear-gradient(180deg, #1a2030, #121622);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.book:hover {
+  transform: translateY(-6px);
+}
+
+.book h3 {
+  font-size: 1.4rem;
+}
+
+.book p {
+  color: #b9c2ff;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+.price {
+  font-weight: bold;
+  color: #ffd479;
+}
+
+button {
+  background: linear-gradient(135deg, #7a6cff, #4cc3ff);
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  color: #0b0e14;
+  cursor: pointer;
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 28px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 0.85rem;
+  color: #b6beff;
+}
